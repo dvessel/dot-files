@@ -1,0 +1,7 @@
+#compdef unsloth
+
+_unsloth_completion() {
+  eval $(env _TYPER_COMPLETE_ARGS="${words[1,$CURRENT]}" _UNSLOTH_COMPLETE=complete_zsh unsloth)
+}
+
+compdef _unsloth_completion unsloth

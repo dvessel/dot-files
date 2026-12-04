@@ -37,5 +37,6 @@ iCloudDocs
 .sqlite_history
 .swiftpm
 .Trash
+.unsloth
 .viminfo
 .vscode*
