@@ -15,7 +15,6 @@ jeffreytse/zsh-vi-mode post:zsh-vi-mode-options
 
 # zsh auto completions.
 nilsonholger/osx-zsh-completions kind:fpath
-ocodo/ollama_zsh_completion kind:fpath
 zsh-users/zsh-completions path:src kind:fpath
 
 # helpers

@@ -16,8 +16,6 @@ iCloudDocs
 !.config/vscodium/settings.json
 !.config/vscodium/snippets
 .config/.zsh_sessions
-.continue/*
-!.continue/config.yaml
 .lldb
 .local/bin
 .local/include
@@ -28,11 +26,6 @@ iCloudDocs
 .mailcap
 .mime.types
 .npm
-.ollama/*
-.ollama/models/*
-!.ollama/models
-!.ollama/models/manifests
-!.ollama/models/tracking-blobs
 .ssh
 .sqlite_history
 .swiftpm
