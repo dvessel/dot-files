@@ -27,3 +27,5 @@
 [alias]
   ignore = update-index --skip-worktree
   unignore = update-index --no-skip-worktree
+[log]
+	date = format-local:%a %b %-d, %-I:%M%p - %Y
