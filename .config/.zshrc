@@ -37,7 +37,7 @@ esac
 
 # Shell integrations and aggregated zsource/*.zsh. Maintain order for set names.
 acsource zsh-aggregate \
-  /opt/homebrew/opt/fzf/shell/{key-bindings,completion}.zsh(N) \
+  /opt/homebrew/opt/fzf/shell/completion.zsh \
   $ZDOTDIR/zsource/{options,zplugins-options,antidote,*}.zsh
 
 # Normally handled by antidote zplugins->mattmc3/ez-compinit
