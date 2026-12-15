@@ -2,6 +2,7 @@ regular cl clear
 regular dl cd ~/Downloads
 regular dt cd ~/Desktop
 regular ho cd ~
+regular lc launchctl
 regular lg lazygit
 regular ne neovide
 regular nv nvim
