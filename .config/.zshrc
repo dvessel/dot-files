@@ -24,8 +24,9 @@ export ZFUNCDIR=${ZFUNCDIR:-$HOME/.local/zfunctions}
 autoload -Uz $ZFUNCDIR/[^_]*(:t.N) &>/dev/null
 
 # Add local paths, keep [-U]nique.
-typeset -gU  path=( ~/.local/{bin,zbin} $path )
-typeset -gU fpath=( $ZFUNCDIR $fpath )
+typeset -gU    path=( ~/.local/{bin,zbin} $path )
+typeset -gU   fpath=( $ZFUNCDIR $fpath )
+typeset -gU manpath=( ~/.local/share/man $manpath )
 
 # Initialize Homebrew.
 #   0) Native ARM.
