@@ -7,8 +7,9 @@ regular lg lazygit
 regular ne neovide
 regular nv nvim
 regular odiff opendiff
-regular rabf retroarch --build
-regular rabu retroarch --build --update
-regular rax retroarch --x86_64
+regular ra retroarch
+regular sl unsloth
+regular slp unsloth start pi --model
+regular sls unsloth studio
 regular vs codium
 global ras ~/Games/Support/RetroArch/scripts
