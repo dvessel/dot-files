@@ -14,6 +14,8 @@
 		<string>UseGlobal</string>
 		<key>com.apple.finder</key>
 		<string>Custom</string>
+		<key>com.apple.findmy</key>
+		<string>UseGlobal</string>
 		<key>com.apple.iBooksX</key>
 		<string>UseGlobal</string>
 		<key>com.apple.iCal</key>

@@ -477,34 +477,6 @@
 				<false/>
 			</dict>
 		</dict>
-		<key>com.kapeli.dashdoc - Create Snippet in Dash - createSnippetService</key>
-		<dict>
-			<key>enabled_context_menu</key>
-			<false/>
-			<key>enabled_services_menu</key>
-			<false/>
-			<key>presentation_modes</key>
-			<dict>
-				<key>ContextMenu</key>
-				<false/>
-				<key>ServicesMenu</key>
-				<false/>
-			</dict>
-		</dict>
-		<key>com.kapeli.dashdoc - Look Up in Dash - lookupService</key>
-		<dict>
-			<key>enabled_context_menu</key>
-			<false/>
-			<key>enabled_services_menu</key>
-			<false/>
-			<key>presentation_modes</key>
-			<dict>
-				<key>ContextMenu</key>
-				<false/>
-				<key>ServicesMenu</key>
-				<false/>
-			</dict>
-		</dict>
 		<key>com.mitchellh.ghostty - New Ghostty Tab Here - openTab</key>
 		<dict>
 			<key>enabled_context_menu</key>
