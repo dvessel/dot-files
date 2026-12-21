@@ -8,8 +8,8 @@ regular ne neovide
 regular nv nvim
 regular odiff opendiff
 regular ra retroarch
-regular sl unsloth
-regular slp unsloth start pi --model
-regular sls unsloth studio
+regular us unsloth
+regular usp unsloth start pi --model
+regular uss unsloth studio
 regular vs codium
 global ras ~/Games/Support/RetroArch/scripts
