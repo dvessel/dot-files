@@ -1,41 +1,36 @@
 #!/usr/bin/env zsh
+# Rename a Safari .webloc to the page's <title> and create thumbnail.
 
 url=`plutil -p $1 | sed -En 's/.*"(.*)"$/\1/p'`
-title=$( python3 -c "
-import sys
-import urllib.request
+title=$( /opt/homebrew/bin/python3 -c "
+import sys, urllib.request
 from html.parser import HTMLParser
 
-class TitleParser(HTMLParser):
+class T(HTMLParser):
     def __init__(self):
-        super().__init__()
-        self.in_title = False
-        self.title = ''
-
+        super().__init__(); self.i = self.done = False; self.t = ''
     def handle_starttag(self, tag, attrs):
-        if tag == 'title':
-            self.in_title = True
-
-    def handle_data(self, data):
-        if self.in_title:
-            self.title += data
-
+        if tag == 'title' and not self.done: self.i = True
+    def handle_data(self, d):
+        if self.i: self.t += d
     def handle_endtag(self, tag):
         if tag == 'title':
-            self.in_title = False
+            self.i, self.done = False, True
 
+url = sys.argv[1]
 try:
-    # Some sites block default python user-agent
-    req = urllib.request.Request(sys.argv[1], headers={'User-Agent': 'Mozilla/5.0'})
-    with urllib.request.urlopen(req, timeout=10) as response:
-        html = response.read().decode('utf-8', errors='ignore')
-
-    parser = TitleParser()
-    parser.feed(html)
-    print(parser.title.strip())
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    with urllib.request.urlopen(req, timeout=10) as r:
+        cs, body = r.headers.get_content_charset(), r.read(512 * 1024)
+    p = T(); p.feed(body.decode(cs or 'utf-8', 'replace')); p.close()
 except Exception as e:
-    print(f'Error: {e}', file=sys.stderr)
-    sys.exit(1)
+    print(f'Error: {url}: {e}', file=sys.stderr); sys.exit(1)
+
+t = ' '.join(p.t.split())
+if not t:
+    # page fetched fine, but has no <title>
+    sys.exit(2)
+print(t)
 " $url )
 
 if [[ -n $title ]]
