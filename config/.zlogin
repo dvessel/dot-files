@@ -13,3 +13,7 @@ fi
 function chpwd {
   print -l -- ${(fu)"$( dirs -pl )"} >! $XDG_STATE_HOME/zdirstack
 }
+
+function _precmd { PRECMD=$1 }
+autoload -Uz add-zsh-hook
+add-zsh-hook preexec _precmd
