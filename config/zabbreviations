@@ -1,5 +1,7 @@
 regular cl clear
 regular dl cd ~/Downloads
+regular doc cd ~/Documents
+regular dot cd ~/.dotfiles
 regular dt cd ~/Desktop
 regular ho cd ~
 regular lc launchctl
