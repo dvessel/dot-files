@@ -1,0 +1,13 @@
+#!/usr/bin/env zsh
+# Leaks on wake from sleep with Appearance: Auto. Use light or dark.
+#function leaked-windows {
+  swift - <<'EOF'
+  import CoreGraphics
+  let all = CGWindowListCopyWindowInfo([.optionAll], kCGNullWindowID) as? [[String: Any]] ?? []
+  let leaked = all.filter {
+    ($0[kCGWindowOwnerName as String] as? String) == "Window Server" &&
+    ($0[kCGWindowLayer as String] as? Int) == 2147483646
+  }
+  print("Leaked windows:", leaked.count)
+EOF
+#}
