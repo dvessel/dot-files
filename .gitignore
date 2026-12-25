@@ -4,6 +4,7 @@ config/lnav
 config/homebrew
 config/mactop
 config/swiftpm
+config/vortix
 config/vscodium/*
 !config/vscodium/installed-extensions.txt
 !config/vscodium/keybindings.json
